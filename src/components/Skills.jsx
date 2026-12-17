@@ -7,7 +7,7 @@ import Java from "../assets/java.png";
 import PHP from "../assets/php.png";
 import node from "../assets/node.png";
 import mongo from "../assets/mongo.png";
-import nextjs from "../assets/nextjs.webp"
+import nextjs from "../assets/nextjs.webp";
 
 const Skills = () => {
   return (
@@ -69,7 +69,6 @@ const Skills = () => {
             <img className="w-20 mx-auto pt-4" src={mongo} alt="MongoDB Icon" />
             <p className="my-4">MongoDB</p>
           </div>
-          
         </div>
       </div>
     </div>

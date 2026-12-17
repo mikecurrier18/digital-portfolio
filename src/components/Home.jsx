@@ -12,7 +12,7 @@ const Home = () => {
           Michael Currier,
         </h1>
         <h2 className="text-4xl sm:text-7xl font-bold text-[#8892b8]">
-          Full Stack Developer
+          Full Stack Engineer &#x26; Business Specialist
         </h2>
         <p className="text-[#8892b8] py-4 max-w-[700px]">
           I'm a full-stack developer with a wide range of freelance
